@@ -1,0 +1,35 @@
+# adguard - files that never enter the repository
+
+# ---- Environment ----
+.env
+.env.*
+!.env.example
+
+# ---- Signing certificates ----
+# Private signing keys generated locally for S/MIME profile signing.
+# Stored only as GitHub Actions secrets (SIGN_KEY, SIGN_CRT).
+*.key
+*.crt
+*.pem
+*.signed
+
+# ---- Build output ----
+_site/
+
+# ---- Logs ----
+*.log
+
+# ---- Controle de trabalho ----
+# Rascunho de trabalho, nao documentacao: muda a cada sessao e cita o que
+# ainda esta quebrado.
+CHECKLIST.md
+
+# ---- OS and editors ----
+.DS_Store
+Thumbs.db
+.idea/
+
+# ---- Loose attachments in the root ----
+# Real documents arrive by e-mail and land in the root by mistake.
+/*.pdf
+/*.xlsx
