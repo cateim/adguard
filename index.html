@@ -397,8 +397,11 @@
 
 <script>
   // Detecta se não é iOS/Safari - mostra aviso
-  const isIOS = /iP(hone|ad|od)/.test(navigator.userAgent);
-  const isSafari = /^((?!chrome|android).)*safari/i.test(navigator.userAgent);
+  // O iPad se identifica como Mac; só a tela de toque o diferencia.
+  const ua = navigator.userAgent;
+  const isIOS = /iP(hone|ad|od)/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  // No iOS, os outros navegadores também trazem "Safari" no nome.
+  const isSafari = /Version\/\S+.*Safari\//.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS|OPT\/|GSA\/|DuckDuckGo|YaBrowser/.test(ua);
 
   if (!isIOS || !isSafari) {
     document.getElementById('ios-warning').style.display = 'flex';

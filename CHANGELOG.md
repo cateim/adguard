@@ -10,6 +10,10 @@ O formato segue o [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/)
 
 - Página de instalação iOS (`index.html`), template `adguard_doh_ios.mobileconfig` e workflow do GitHub Pages (`.github/workflows/static.yml`) extraídos do repositório `DIY` para manter a entrega do perfil pública em `https://cateim.github.io/adguard/`.
 
+### 🐛 Fixed
+
+- **Aviso "abra no Safari" trocado**: Chrome, Firefox, Edge e outros navegadores do iPhone agora recebem o aviso, porque neles a instalação do perfil não abre; o Safari do iPad, que se identifica como Mac, deixa de recebê-lo.
+
 ## Legenda
 
 | Tipo          | Significado                           |
